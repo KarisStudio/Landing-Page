@@ -16,31 +16,30 @@
             <!-- Service Card 1: Roblox Game Experiences -->
             <article aria-pressed="false" role="button" tabindex="0"
                 class="karis-service-card relative flex flex-col p-[18px_18px_25px] border border-[rgba(47,127,127,0.16)] rounded-[30px] bg-[rgba(255,255,255,0.78)] shadow-[0_16px_40px_rgba(47,127,127,0.09)] overflow-hidden backdrop-blur-[8px] transition-all duration-280 ease-in-out cursor-pointer outline-none min-w-0 text-[#2F7F7F] hover:-translate-y-[9px] hover:rotate-[-0.3deg] hover:border-[rgba(47,127,127,0.42)] hover:shadow-[0_25px_48px_rgba(47,127,127,0.16)] focus-visible:outline focus-visible:outline-3 focus-visible:outline-[#F472B6] focus-visible:outline-offset-4 before:absolute before:inset-x-0 before:top-0 before:h-[6px] before:bg-[image:linear-gradient(180deg,#F5A6BA_0%,#EF69A8_48%,#2F7F7F_100%)] before:opacity-90">
-                <img alt="Roblox Game Experiences"
+                <img alt="Brand Worlds"
                     class="h-[235px] md:h-[205px] flex-none object-cover rounded-[22px] my-[10px] mx-0 mb-[25px] bg-[#F9F3F4] shadow-[0_8px_20px_rgba(47,127,127,0.10)] transition-all duration-350 ease-in-out w-full group-hover:scale-[1.015] hover:saturate-[1.08]"
-                    loading="lazy" src="{{ asset('image/clevo.png') }}" />
+                    loading="lazy" src="{{ asset('images/projects/clevo-world/1.jpg') }}" />
                 <h3
                     class="relative text-left normal-case text-[clamp(1.18rem,1.55vw,1.48rem)] md:text-[1.4rem] leading-[1.18] tracking-[-0.025em] font-black m-0 mb-[16px] pl-[14px] border-l-4 border-[#F5A6BA] text-[#2F7F7F] min-h-0 md:min-h-[2.35em] font-['Baloo_2']">
-                    Roblox Game
+                    Brand
                     <br />
-                    Experiences
+                    Worlds
                 </h3>
                 <p class="font-['Raleway'] text-[14px] leading-[1.55] text-[#355E60] font-medium m-0 mb-[18px]">
-                    We create fully customized Roblox worlds where players can explore, play, and experience your brand
-                    story in an interactive and memorable way.
+                    A custom Roblox world where players live your brand story.
                 </p>
                 <ul class="list-none p-0 mt-auto mb-0 grid gap-[9px]">
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Immersive virtual environments
+                        Missions &amp; roleplay
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Interactive missions, roleplay, and social features
+                        Social features
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Designed to reflect real-world products and brand identity
+                        Real products, rebuilt in Roblox
                     </li>
                 </ul>
             </article>
@@ -48,31 +47,30 @@
             <!-- Service Card 2: Interactive Brand Booth Activation -->
             <article aria-pressed="false" role="button" tabindex="0"
                 class="karis-service-card relative flex flex-col p-[18px_18px_25px] border border-[rgba(47,127,127,0.16)] rounded-[30px] bg-[rgba(255,255,255,0.78)] shadow-[0_16px_40px_rgba(47,127,127,0.09)] overflow-hidden backdrop-blur-[8px] transition-all duration-280 ease-in-out cursor-pointer outline-none min-w-0 text-[#2F7F7F] hover:-translate-y-[9px] hover:rotate-[-0.3deg] hover:border-[rgba(47,127,127,0.42)] hover:shadow-[0_25px_48px_rgba(47,127,127,0.16)] focus-visible:outline focus-visible:outline-3 focus-visible:outline-[#F472B6] focus-visible:outline-offset-4 before:absolute before:inset-x-0 before:top-0 before:h-[6px] before:bg-[image:linear-gradient(180deg,#F5A6BA_0%,#EF69A8_48%,#2F7F7F_100%)] before:opacity-90">
-                <img alt="Interactive Brand Booth Activation"
+                <img alt="Avatar and UGC"
                     class="h-[235px] md:h-[205px] flex-none object-cover rounded-[22px] my-[10px] mx-0 mb-[25px] bg-[#F9F3F4] shadow-[0_8px_20px_rgba(47,127,127,0.10)] transition-all duration-350 ease-in-out w-full group-hover:scale-[1.015] hover:saturate-[1.08]"
-                    loading="lazy" src="{{ asset('image/f1.png') }}" />
+                    loading="lazy" src="{{ asset('images/projects/clevo-world/3.jpg') }}" />
                 <h3
                     class="relative text-left normal-case text-[clamp(1.18rem,1.55vw,1.48rem)] md:text-[1.4rem] leading-[1.18] tracking-[-0.025em] font-black m-0 mb-[16px] pl-[14px] border-l-4 border-[#F5A6BA] text-[#2F7F7F] min-h-0 md:min-h-[2.35em] font-['Baloo_2']">
-                    Interactive Brand
+                    Avatar
                     <br />
-                    Booth Activation
+                    &amp; UGC
                 </h3>
                 <p class="font-['Raleway'] text-[14px] leading-[1.55] text-[#355E60] font-medium m-0 mb-[18px]">
-                    We create engaging, interactive brand booths strategically placed in high-traffic Roblox experiences
-                    to connect with your audience where they already play.
+                    Items players wear across all of Roblox. Limited drops as quest rewards.
                 </p>
                 <ul class="list-none p-0 mt-auto mb-0 grid gap-[9px]">
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Strategic placement in popular worlds
+                        Hats &amp; gear
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Mini-games and product showcases
+                        Classic &amp; layered 3D clothing
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Lasting brand impressions in the community
+                        Full avatar bundles
                     </li>
                 </ul>
             </article>
@@ -80,31 +78,30 @@
             <!-- Service Card 3: Branded Roblox Avatar UGC Items -->
             <article aria-pressed="false" role="button" tabindex="0"
                 class="karis-service-card relative flex flex-col p-[18px_18px_25px] border border-[rgba(47,127,127,0.16)] rounded-[30px] bg-[rgba(255,255,255,0.78)] shadow-[0_16px_40px_rgba(47,127,127,0.09)] overflow-hidden backdrop-blur-[8px] transition-all duration-280 ease-in-out cursor-pointer outline-none min-w-0 text-[#2F7F7F] hover:-translate-y-[9px] hover:rotate-[-0.3deg] hover:border-[rgba(47,127,127,0.42)] hover:shadow-[0_25px_48px_rgba(47,127,127,0.16)] focus-visible:outline focus-visible:outline-3 focus-visible:outline-[#F472B6] focus-visible:outline-offset-4 before:absolute before:inset-x-0 before:top-0 before:h-[6px] before:bg-[image:linear-gradient(180deg,#F5A6BA_0%,#EF69A8_48%,#2F7F7F_100%)] before:opacity-90">
-                <img alt="Branded Roblox Avatar UGC Items"
+                <img alt="Interactive Booth"
                     class="h-[235px] md:h-[205px] flex-none object-cover rounded-[22px] my-[10px] mx-0 mb-[25px] bg-[#F9F3F4] shadow-[0_8px_20px_rgba(47,127,127,0.10)] transition-all duration-350 ease-in-out w-full group-hover:scale-[1.015] hover:saturate-[1.08]"
-                    loading="lazy" src="{{ asset('image/f2.png') }}" />
+                    loading="lazy" src="{{ asset('images/projects/facetology/1.jpg') }}" />
                 <h3
                     class="relative text-left normal-case text-[clamp(1.18rem,1.55vw,1.48rem)] md:text-[1.4rem] leading-[1.18] tracking-[-0.025em] font-black m-0 mb-[16px] pl-[14px] border-l-4 border-[#F5A6BA] text-[#2F7F7F] min-h-0 md:min-h-[2.35em] font-['Baloo_2']">
-                    Branded Roblox
+                    Interactive
                     <br />
-                    Avatar UGC Items
+                    Booth
                 </h3>
                 <p class="font-['Raleway'] text-[14px] leading-[1.55] text-[#355E60] font-medium m-0 mb-[18px]">
-                    We design exclusive virtual avatar items that allow players to wear, share, and promote your brand
-                    across the entire Roblox universe.
+                    Branded booths inside popular Roblox games, where your audience already plays.
                 </p>
                 <ul class="list-none p-0 mt-auto mb-0 grid gap-[9px]">
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        <strong class="text-[#2F7F7F]">Custom Accessories</strong> – Hats, backpacks, layered clothing
+                        Placement in top Indonesian games
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        <strong class="text-[#2F7F7F]">Brand Expression</strong> – Organic player promotion
+                        NPC product guides
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        <strong class="text-[#2F7F7F]">Collectibles</strong> – Event-exclusive items
+                        Free limited UGC rewards
                     </li>
                 </ul>
             </article>
@@ -112,31 +109,30 @@
             <!-- Service Card 4: Roblox KOL(community) -->
             <article aria-pressed="false" role="button" tabindex="0"
                 class="karis-service-card relative flex flex-col p-[18px_18px_25px] border border-[rgba(47,127,127,0.16)] rounded-[30px] bg-[rgba(255,255,255,0.78)] shadow-[0_16px_40px_rgba(47,127,127,0.09)] overflow-hidden backdrop-blur-[8px] transition-all duration-280 ease-in-out cursor-pointer outline-none min-w-0 text-[#2F7F7F] hover:-translate-y-[9px] hover:rotate-[-0.3deg] hover:border-[rgba(47,127,127,0.42)] hover:shadow-[0_25px_48px_rgba(47,127,127,0.16)] focus-visible:outline focus-visible:outline-3 focus-visible:outline-[#F472B6] focus-visible:outline-offset-4 before:absolute before:inset-x-0 before:top-0 before:h-[6px] before:bg-[image:linear-gradient(180deg,#F5A6BA_0%,#EF69A8_48%,#2F7F7F_100%)] before:opacity-90">
-                <img alt="Roblox KOL community"
+                <img alt="Live Events"
                     class="h-[235px] md:h-[205px] flex-none object-cover rounded-[22px] my-[10px] mx-0 mb-[25px] bg-[#F9F3F4] shadow-[0_8px_20px_rgba(47,127,127,0.10)] transition-all duration-350 ease-in-out w-full group-hover:scale-[1.015] hover:saturate-[1.08]"
-                    loading="lazy" src="{{ asset('image/clevo.png') }}" />
+                    loading="lazy" src="{{ asset('images/projects/facetology/3.jpg') }}" />
                 <h3
                     class="relative text-left normal-case text-[clamp(1.18rem,1.55vw,1.48rem)] md:text-[1.4rem] leading-[1.18] tracking-[-0.025em] font-black m-0 mb-[16px] pl-[14px] border-l-4 border-[#F5A6BA] text-[#2F7F7F] min-h-0 md:min-h-[2.35em] font-['Baloo_2']">
-                    Roblox KOL
+                    Live
                     <br />
-                    (Community)
+                    Events
                 </h3>
                 <p class="font-['Raleway'] text-[14px] leading-[1.55] text-[#355E60] font-medium m-0 mb-[18px]">
-                    We connect your brand with top Roblox Key Opinion Leaders and community influencers to amplify your
-                    reach and drive authentic engagement.
+                    Launches, events, competitions, concerts and community events inside Roblox, hosted by our team.
                 </p>
                 <ul class="list-none p-0 mt-auto mb-0 grid gap-[9px]">
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Targeted influencer campaigns & streaming partnerships
+                        Launches &amp; competitions
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Community-driven events and creator meetups
+                        Concerts &amp; community events
                     </li>
                     <li
                         class="relative pt-[9px] pr-[10px] pb-[9px] pl-[31px] m-0 rounded-[12px] bg-[image:linear-gradient(180deg,rgba(245,166,186,0.14),rgba(255,255,255,0.2))] text-[14px] leading-[1.55] text-[#355E60] font-medium before:content-['✓'] before:absolute before:left-[10px] before:top-[9px] before:text-[#2F7F7F] before:font-black">
-                        Authentic advocacy within the Roblox ecosystem
+                        Amplified by the 36,000+ KARIS community
                     </li>
                 </ul>
             </article>

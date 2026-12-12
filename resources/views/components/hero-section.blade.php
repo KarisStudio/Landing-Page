@@ -354,8 +354,8 @@
         </h1>
 
         <p class="text-base sm:text-lg text-[raleway] text-slate-600 mb-8 max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed">
-          Bring your ideas to life on Roblox! We help you create high-quality, creative Roblox games, maps, and
-          experiences tailored to your vision.
+          An all-women Roblox and game production studio from Indonesia. We ship brand and IP experiences,
+          backed by the 36,000+ women creators of the KARIS community.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
           <a href="{{ route('contact.index') }}"
@@ -383,8 +383,8 @@
           </div>
           <div class="h-8 w-px bg-pastel-pink/40"></div>
           <div class="text-center lg:text-left">
-            <p class="font-heading text-2xl font-bold text-deep-teal">100%</p>
-            <p class="text-xs text-slate-500 font-medium">Responsive & Friendly</p>
+            <p class="font-heading text-2xl font-bold text-deep-teal">1M+</p>
+            <p class="text-xs text-slate-500 font-medium">Plays Total</p>
           </div>
         </div>
       </div>
@@ -394,18 +394,18 @@
         <div class="hero-roblox-art-frame">
           <div class="hero-mascot-pair" role="group" aria-label="Maskot Karis Studio: dua karakter Roblox asli">
             <figure class="hero-mascot hero-mascot-girl">
-              <img src="./image/f2.png" alt="Maskot Roblox perempuan Karis Studio, karakter asli tanpa perubahan"
+              <img src="{{ asset('image/hero-suzzanna.jpg') }}" alt="Suzzanna Forbidden Village, PUBG Mobile WOW map by KARIS Studio"
                 loading="eager" decoding="async" />
 
             </figure>
             <figure class="hero-mascot hero-mascot-boy">
-              <img src="./image/f1.png" alt="Maskot Roblox perempuan berbusana pink, karakter asli tanpa perubahan"
+              <img src="{{ asset('image/hero-facetology.jpg') }}" alt="Facetology interactive booth in Roblox by KARIS Studio"
                 loading="eager" decoding="async" />
 
             </figure>
           </div>
-          <span class="hero-float-tag hero-float-tag-pink">🎮 Game Dev</span>
-          <span class="hero-float-tag hero-float-tag-mint">✦ Creative Build</span>
+          <span class="hero-float-tag hero-float-tag-pink">🎮 Facetology</span>
+          <span class="hero-float-tag hero-float-tag-mint">✦ PUBG Mobile WOW</span>
         </div>
       </div>
     </div>

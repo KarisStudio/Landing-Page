@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KARIS Studio is an all-women Roblox and game production studio from Indonesia. We ship playable brand and IP experiences.">
+  <meta property="og:title" content="KARIS Studio · Playable Brands & IP">
+  <meta property="og:description" content="An all-women Roblox and game production studio from Indonesia. Clevo World, Suzzanna × PUBG Mobile, The Hardest Farming Game and more.">
+  <meta property="og:image" content="{{ asset('images/projects/clevo-world/1.jpg') }}">
+  <meta property="og:type" content="website">
   <title>@yield('title', 'Karis Studio - Landing Page')</title>
 
   <!-- Tailwind CSS CDN -->

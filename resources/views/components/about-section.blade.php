@@ -17,10 +17,10 @@
                 About Us
             </h2>
             <p class="about-intro max-w-[820px] mx-auto font-['Raleway'] text-center text-[#476d70] text-[clamp(1.05rem,1.35vw,1.25rem)] leading-[1.85] font-medium m-0 bg-[rgba(255,255,255,0.75)] border border-[rgba(255,255,255,0.9)] shadow-[0_12px_36px_rgba(63,111,105,0.07)] rounded-[22px] p-[20px_24px] backdrop-blur-[12px]">
-                Karis Studio is an independent Roblox development studio creating engaging digital experiences through thoughtful design, reliable scripting, and polished builds. We partner with creators, brands, and businesses to turn ideas into interactive worlds.
+                <strong>KARIS Studio</strong> (PT KARIS KREATIF JELITA) is an all-women Roblox and game production studio from Indonesia. We build our own games and deliver client projects, especially for brands and IPs.
             </p>
             <p class="about-emphasis relative text-[#2f7f7f] font-['Raleway'] text-[clamp(1rem,1.2vw,1.15rem)] leading-[1.75] font-bold max-w-[760px] mx-auto mt-[1.5rem] p-[1rem_1.25rem] text-center bg-[rgba(255,255,255,0.82)] border border-[rgba(108,235,197,0.6)] rounded-[8px_24px_24px_24px] shadow-[0_12px_32px_rgba(47,127,127,0.08)] backdrop-blur-[12px]">
-                We bring together builders, designers, scripters, and creators to craft engaging experiences for both players and brands.
+                We bring builders, designers, programmers and creators together to make Roblox experiences for players and brands, and we open doors for women creators while we do it.
             </p>
         </div>
         <div aria-label="Karis Studio character artwork" class="about-art hidden">
