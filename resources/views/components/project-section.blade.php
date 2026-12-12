@@ -926,7 +926,7 @@
                   rel="noopener noreferrer" style="background: linear-gradient(180deg, #F5A6BA 0%, #A5185F 100%);"
                   class="w-full inline-flex items-center justify-center gap-2 text-white font-bold px-4 py-2.5 rounded-xl text-xs transition shadow-md hover:opacity-90 hover:shadow-lg font-['Raleway'] mt-auto">
                   <i class="fa-solid fa-gamepad text-sm"></i>
-                  <span>Play / Open Roblox Map</span>
+                  <span x-text="activeProject.link_label || 'Play / Open Roblox Map'"></span>
                   <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-80"></i>
                 </a>
               </template>

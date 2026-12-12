@@ -37,6 +37,8 @@ return [
 
     'discord' => [
         'webhook_url' => env('DISCORD_WEBHOOK_URL'),
+        // Who gets pinged: <@USER_ID>, <@&ROLE_ID>, @everyone, or leave empty
+        'mention' => env('DISCORD_MENTION', ''),
     ],
 
 ];

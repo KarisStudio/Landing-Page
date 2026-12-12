@@ -98,41 +98,6 @@
 
 <body class="bg-milky-white text-gray-800 antialiased selection:bg-pastel-pink selection:text-white">
 
-  <!-- Intro Screen Animasi -->
-  <div id="karis-intro" aria-label="Karis Studio sedang dimuat"
-    style="position: fixed; inset: 0; z-index: 99999; display: grid; place-items: center; background: linear-gradient(135deg, #F9A8D4 0%, #F9F3F4 48%, #6EE7B7 100%); transition: opacity .7s ease;">
-    <div style="text-align: center;">
-      <h1 style="font-family:'Baloo 2',cursive; font-size: 2rem; color:#2F7F7F; font-weight:700;">Karis Studio</h1>
-      <p style="font-size:12px; font-weight:700; letter-spacing:3px; color:#6c9692;">LOADING...</p>
-    </div>
-  </div>
-  <script>
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        const intro = document.getElementById('karis-intro');
-        if (intro) { intro.style.opacity = '0'; setTimeout(() => intro.remove(), 700); }
-      }, 1200);
-    });
-  </script>
-  <script>
-    window.addEventListener("load", function () {
-  const intro = document.getElementById("karis-intro");
-  const progress = document.querySelector(".intro-progress");
-  
-  let width = 0;
-  const interval = setInterval(function () {
-    if (width >= 100) {
-      clearInterval(interval);
-      // Sembunyikan elemen intro setelah loading selesai
-      intro.classList.add("fade-out");
-    } else {
-      width += 10;
-      progress.style.width = width + "%";
-    }
-  }, 50);
-});
-  </script>
-
   <!-- Panggil Komponen Navbar -->
   @include('components.navbar')
 

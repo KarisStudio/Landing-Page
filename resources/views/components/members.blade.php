@@ -30,7 +30,7 @@
                         <h4 class="text-[#a5185f] font-extrabold text-base tracking-wide font-['Baloo_2']">Girl Developers & Creators</h4>
                     </div>
                     <div class="text-[clamp(2.5rem,5vw,3.5rem)] font-extrabold text-[#a5185f] tracking-tight font-['Baloo_2'] leading-none">
-                        10,000+
+                        36,000+
                     </div>
                     <p class="text-xs text-[#718583] font-['Raleway'] mt-1">Active women shaping the future of web & game development</p>
                 </div>

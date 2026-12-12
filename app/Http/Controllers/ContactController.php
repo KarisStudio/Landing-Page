@@ -22,7 +22,7 @@ class ContactController extends Controller
             'preferred_time' => 'nullable|date_format:H:i',
         ]);
 
-        $webhookUrl = env('DISCORD_WEBHOOK_URL');
+        $webhookUrl = config('services.discord.webhook_url');
 
         if (!$webhookUrl) {
             if ($request->expectsJson()) {
@@ -36,7 +36,8 @@ class ContactController extends Controller
 
         // 2. Susun payload Discord Embed
         $discordPayload = [
-            'content' => '🔔 <@548090807740268564> Ada pesanan/booking masuk baru!',
+            'content' => trim(config('services.discord.mention') . ' 🔔 Ada pesanan/booking masuk baru!'),
+            'allowed_mentions' => ['parse' => ['users', 'roles', 'everyone']],
             'embeds' => [
                 [
                     'title' => '🎮 New Booking Request - Karis Studio',
@@ -54,22 +55,22 @@ class ContactController extends Controller
                         ],
                         [
                             'name'   => 'Company Name',
-                            'value'  => !empty($validated['company_name']) ?: '-',
+                            'value'  => ($validated['company_name'] ?? null) ?: '-',
                             'inline' => true,
                         ],
                         [
                             'name'   => 'Type of Inquiry',
-                            'value'  => $validated['inquiry_type'] ?: '-',
+                            'value'  => ($validated['inquiry_type'] ?? null) ?: '-',
                             'inline' => true,
                         ],
                         [
                             'name'   => 'Estimated Budget',
-                            'value'  => !empty($validated['budget']) ?: 'Pending further discussion.',
+                            'value'  => ($validated['budget'] ?? null) ?: 'Pending further discussion.',
                             'inline' => true,
                         ],
                         [
                             'name'   => 'Preferred Date',
-                            'value'  => $validated['preferred_date'] ?: '-',
+                            'value'  => ($validated['preferred_date'] ?? null) ?: '-',
                             'inline' => true,
                         ],
                         [
@@ -79,7 +80,7 @@ class ContactController extends Controller
                         ],
                         [
                             'name'   => 'Project Details',
-                            'value'  => !empty($validated['project_detail']) ?: '-',
+                            'value'  => ($validated['project_detail'] ?? null) ?: '-',
                             'inline' => false,
                         ],
                     ],

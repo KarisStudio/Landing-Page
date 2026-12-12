@@ -205,73 +205,38 @@
         <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
       </a>
     </div>
-    <!-- NEWS MANAGEMENT: Tambah/edit artikel dengan menyalin satu blok <article class="news-card">. Ubah gambar, kategori, tanggal, judul, ringkasan, dan tautan. -->
+    @php
+      $newsPath = storage_path('app/news.json');
+      $homeNews = file_exists($newsPath) ? array_slice(json_decode(file_get_contents($newsPath), true) ?? [], 0, 3) : [];
+      $newsColors = [['pink-100','pink-700','from-pink-100 via-purple-100 to-teal-100'], ['teal-100','teal-700','from-teal-100 via-blue-100 to-pink-100'], ['purple-100','purple-700','from-purple-100 via-pink-100 to-yellow-100']];
+    @endphp
+    <!-- Berita diambil dari storage/app/news.json (3 teratas tampil di sini, semuanya di halaman /news) -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <!-- ARTICLE 1: ganti images/news-1.jpg dengan gambar artikel sendiri -->
-      <article
-        class="news-card group overflow-hidden rounded-3xl bg-milky-white border border-pink-100 shadow-sm hover:shadow-xl transition-all">
-        <a href="articles/kabar-terbaru.html" class="block overflow-hidden"><img src="image/news.png"
-            alt="Preview kabar terbaru Karis Studio" loading="lazy"
-            class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div
-            class="w-full h-48 items-center justify-center bg-gradient-to-br from-pink-100 via-purple-100 to-teal-100"
-            style="display:none"><i data-lucide="newspaper" class="w-12 h-12 text-deep-teal/50"></i></div>
-        </a>
-        <div class="p-6">
-          <div class="flex items-center gap-2 text-xs font-semibold mb-3"><span
-              class="px-3 py-1 rounded-full bg-pink-100 text-pink-700">UPDATE</span><time datetime="2026-10-12"
-              class="text-slate-400">12 Okt 2026</time></div>
-          <h3 class="font-heading text-xl font-bold text-deep-teal mb-2">The Latest from Karis Studio</h3>
-          <p class="text-sm leading-relaxed text-slate-600 mb-5">Add a summary of the latest Karis Studio news or
-            announcements here.</p><a href="articles/kabar-terbaru.html"
-            class="inline-flex items-center gap-2 font-semibold text-deep-teal hover:text-soft-blush">Read Article <i
-              data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
-        </div>
-      </article>
-      <!-- ARTICLE 2: duplikasi blok article untuk menambahkan berita -->
-      <article
-        class="news-card group overflow-hidden rounded-3xl bg-milky-white border border-teal-100 shadow-sm hover:shadow-xl transition-all">
-        <a href="articles/di-balik-project.html" class="block overflow-hidden"><img src="image/news.png"
-            alt="Cerita project Karis Studio" loading="lazy"
-            class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div class="w-full h-48 items-center justify-center bg-gradient-to-br from-teal-100 via-blue-100 to-pink-100"
-            style="display:none"><i data-lucide="layers" class="w-12 h-12 text-deep-teal/50"></i></div>
-        </a>
-        <div class="p-6">
-          <div class="flex items-center gap-2 text-xs font-semibold mb-3"><span
-              class="px-3 py-1 rounded-full bg-teal-100 text-teal-700">BEHIND THE SCENES</span><time
-              datetime="2026-10-10" class="text-slate-400">10 Okt 2026</time></div>
-          <h3 class="font-heading text-xl font-bold text-deep-teal mb-2">Behind the Project</h3>
-          <p class="text-sm leading-relaxed text-slate-600 mb-5">Share the creative process, challenges, or interesting
-            stories behind an ongoing project.</p><a href="articles/di-balik-project.html"
-            class="inline-flex items-center gap-2 font-semibold text-deep-teal hover:text-soft-blush">Read Article <i
-              data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
-        </div>
-      </article>
-      <!-- ARTICLE 3: duplikasi blok article untuk menambahkan berita -->
-      <article
-        class="news-card group overflow-hidden rounded-3xl bg-milky-white border border-purple-100 shadow-sm hover:shadow-xl transition-all">
-        <a href="articles/tips-experience-roblox.html" class="block overflow-hidden"><img src="image/news.png"
-            alt="Tips Roblox dari Karis Studio" loading="lazy"
-            class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div
-            class="w-full h-48 items-center justify-center bg-gradient-to-br from-purple-100 via-pink-100 to-yellow-100"
-            style="display:none"><i data-lucide="lightbulb" class="w-12 h-12 text-deep-teal/50"></i></div>
-        </a>
-        <div class="p-6">
-          <div class="flex items-center gap-2 text-xs font-semibold mb-3"><span
-              class="px-3 py-1 rounded-full bg-purple-100 text-purple-700">TIPS</span><time datetime="2026-10-08"
-              class="text-slate-400">8 Okt 2026</time></div>
-          <h3 class="font-heading text-xl font-bold text-deep-teal mb-2">Tips for Creating a Roblox Experience</h3>
-          <p class="text-sm leading-relaxed text-slate-600 mb-5">Use this article to share tips, quick tutorials, or
-            insights about Roblox.</p><a href="articles/tips-experience-roblox.html"
-            class="inline-flex items-center gap-2 font-semibold text-deep-teal hover:text-soft-blush">Read Article <i
-              data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
-        </div>
-      </article>
+      @foreach ($homeNews as $i => $item)
+        @php [$bg, $fg, $grad] = $newsColors[$i % 3]; @endphp
+        <article
+          class="news-card group overflow-hidden rounded-3xl bg-milky-white border border-{{ $bg }} shadow-sm hover:shadow-xl transition-all">
+          <a href="{{ $item['link'] ?? '#' }}" target="_blank" rel="noopener noreferrer" class="block overflow-hidden">
+            @if (!empty($item['image']))
+              <img src="{{ asset($item['image']) }}" alt="{{ $item['title'] }}" loading="lazy"
+                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105">
+            @else
+              <div class="w-full h-48 flex items-center justify-center bg-gradient-to-br {{ $grad }}">
+                <i data-lucide="newspaper" class="w-12 h-12 text-deep-teal/50"></i></div>
+            @endif
+          </a>
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs font-semibold mb-3"><span
+                class="px-3 py-1 rounded-full bg-{{ $bg }} text-{{ $fg }}">{{ $item['category'] ?? 'NEWS' }}</span><span
+                class="text-slate-400">{{ $item['date'] ?? '' }}</span></div>
+            <h3 class="font-heading text-xl font-bold text-deep-teal mb-2">{{ $item['title'] }}</h3>
+            <p class="text-sm leading-relaxed text-slate-600 mb-5">{{ $item['content'] ?? '' }}</p>
+            <a href="{{ $item['link'] ?? '#' }}" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 font-semibold text-deep-teal hover:text-soft-blush">Read on {{ $item['subtitle'] ?? 'source' }} <i
+                data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+          </div>
+        </article>
+      @endforeach
     </div>
   </div>
 </section>

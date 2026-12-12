@@ -24,7 +24,7 @@
             </p>
         </div>
         <div aria-label="Karis Studio character artwork" class="about-art hidden">
-            <img src="{{ asset('image/member-aida.png') }}" alt="Illustration representing the Karis Studio team" loading="lazy" class="relative block w-[min(100%,500px)] max-h-[490px] object-contain object-center drop-shadow-[0_16px_18px_rgba(47,127,127,0.13)] transition-transform duration-350 hover:-translate-y-[6px] hover:rotate-[1deg]" />
+            <img src="{{ asset('image/member-aida.jpg') }}" alt="Illustration representing the Karis Studio team" loading="lazy" class="relative block w-[min(100%,500px)] max-h-[490px] object-contain object-center drop-shadow-[0_16px_18px_rgba(47,127,127,0.13)] transition-transform duration-350 hover:-translate-y-[6px] hover:rotate-[1deg]" />
         </div>
     </div>
 </section>

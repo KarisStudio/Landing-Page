@@ -25,7 +25,7 @@
             <div class="text-center mb-6 sm:mb-8">
                 <span
                     class="inline-block bg-[#d2f3ed] text-[#23a099] text-[9px] sm:text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2.5 font-['Raleway']">
-                    KARIS STUDIO Â· BOOKING
+                    KARIS STUDIO · BOOKING
                 </span>
                 <h1
                     class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-800 tracking-tight font-['Baloo_2'] leading-tight">
@@ -154,15 +154,14 @@
                     </div>
 
                     <p class="text-[10px] text-slate-400 text-center leading-tight mt-3 font-['Raleway'] px-2">
-                        When you submit, your email app will open with your booking details filled in. Your message will not
-                        be sent until you press Send in your email app.
+                        Your booking goes straight to the Karis Studio team. We'll reply to your email to confirm.
                     </p>
                 </form>
             </div>
 
             <!-- Copyright Footnote -->
             <div class="text-center mt-6 text-[10px] text-slate-400">
-                Â© Karis Studio Â· karis.info
+                © Karis Studio · karis.info
             </div>
         </div>
     </section>
