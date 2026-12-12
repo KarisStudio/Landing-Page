@@ -16,6 +16,17 @@
     },
     {
         "id": "02",
+        "title": "SUZZANNA × PUBG MOBILE",
+        "category": "PUBG MOBILE WOW MAP",
+        "images": [
+            "images/projects/suzzanna-pubg/1.jpg"
+        ],
+        "description": "Suzzanna's Forbidden Village: a 1v4 asymmetrical survival horror map built with PUBG Mobile's WOW Editor Pro and LUA scripting, around Indonesia's horror icon. Survivors destroy Sesajen offerings to escape; Suzzanna hunts them down and drops them into the Cursed Cage. Built Oct–Nov 2026. Proof that we design beyond Roblox and adapt licensed IP with care.",
+        "client": "PUBG Mobile",
+        "date": "2026"
+    },
+    {
+        "id": "03",
         "title": "THE HARDEST FARMING GAME",
         "category": "BRAND WORLD · IMPACT",
         "images": [
@@ -28,7 +39,7 @@
         "link_label": "Watch the Video"
     },
     {
-        "id": "03",
+        "id": "04",
         "title": "FACETOLOGY CAMPAIGN",
         "category": "INTERACTIVE BOOTH",
         "images": [
@@ -43,7 +54,7 @@
         "link_label": "Watch the Video"
     },
     {
-        "id": "04",
+        "id": "05",
         "title": "DATABLOX ACADEMY",
         "category": "EDUCATION",
         "images": [
