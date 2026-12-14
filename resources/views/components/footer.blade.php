@@ -1,14 +1,14 @@
 <footer class="karis-reference-footer grid grid-cols-2 gap-[3.3%] p-[34px_1.3%_30px] bg-[#f5a6ba] bg-[radial-gradient(circle_at_8%_18%,rgba(255,255,255,.52)_0_4px,transparent_5px),radial-gradient(circle_at_92%_82%,rgba(255,255,255,.42)_0_6px,transparent_7px),linear-gradient(180deg,#f5a6ba_0%,#f7bdd4_48%,#e6c8ff_100%)] text-[#315c63] border-0 isolate relative max-lg:grid-cols-1 max-lg:gap-[18px] max-lg:p-[24px_16px]">
  <div class="karis-footer-panel karis-footer-community box-border min-h-[300px] rounded-[32px] p-[34px_32px] relative border border-[rgba(255,255,255,.9)] shadow-[0_14px_34px_rgba(146,61,116,.14),inset_0_1px_0_rgba(255,255,255,.7)] overflow-hidden backdrop-blur-[8px] bg-[linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,242,249,.76))] text-[#54234f] flex flex-col items-start after:content-['✦_♡_✧'] after:absolute after:right-[26px] after:bottom-[18px] after:text-[30px] after:tracking-[10px] after:text-[#e875b0] after:opacity-[0.7] after:pointer-events-none max-lg:min-h-unset max-lg:rounded-[23px] max-lg:p-[27px_23px] max-lg:after:text-[22px] max-lg:after:right-[16px] max-lg:after:bottom-[10px]">
   <h2 class="text-[clamp(25px,2.1vw,40px)] leading-[1.18] font-[850] tracking-[.2px] m-0 mb-[20px] text-[#00B3A4] font-['Baloo_2'] max-lg:text-[29px]">
-   STAY CONNECTED
+   JOIN THE
    <br/>
-   WITH THE COMMUNITY
+   KARIS COMMUNITY
   </h2>
   <p class="text-[clamp(14px,1.12vw,20px)] leading-[1.45] text-[#684b70] m-0 mb-[17px] max-w-[780px] max-lg:text-[15px]">
-   A space to stay close to fellow developers
+   A space where women creators build, learn and grow together on Roblox.
    <br class="max-lg:hidden"/>
-   where questions turn into conversations, and conversations turn into growth.
+   36,000+ members and counting.
   </p>
   <a class="karis-discord-link inline-flex items-center rounded-full bg-[#f5a6ba] text-white no-underline px-[18px] py-[9px] text-[17px] font-[650] shadow-[0_5px_0_rgba(164,76,146,.18)] border-2 border-white" href="https://karis.info" rel="noopener noreferrer" target="_blank">
    Join Us
@@ -57,41 +57,41 @@
  <div class="karis-footer-panel karis-footer-links-panel box-border min-h-[300px] rounded-[32px] p-[34px_6%_28px] relative border border-[rgba(255,255,255,.9)] shadow-[0_14px_34px_rgba(146,61,116,.14),inset_0_1px_0_rgba(255,255,255,.7)] overflow-hidden backdrop-blur-[8px] bg-[linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,245,251,.78))] text-[#54234f] grid grid-cols-3 col-gap-[22px] content-start max-lg:min-h-unset max-lg:rounded-[23px] max-lg:grid-cols-3 max-lg:gap-[14px] max-lg:p-[27px_22px_24px] max-sm:col-gap-[9px] max-sm:pl-[16px] max-sm:pr-[16px]">
   <div class="karis-footer-link-column flex flex-col items-start gap-[18px] max-lg:gap-[14px]">
    <h3 class="text-[clamp(15px,1.35vw,25px)] font-[850] tracking-[.5px] text-[#00B3A4] m-0 mb-[9px] max-lg:text-[14px] max-sm:text-[12px]">
-    CREATE
+    PLAY
    </h3>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="#home">
     Home
    </a>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="#about">
-    About Us
+    Who We Are
    </a>
   </div>
   <div class="karis-footer-link-column flex flex-col items-start gap-[18px] max-lg:gap-[14px]">
    <h3 class="text-[clamp(15px,1.35vw,25px)] font-[850] tracking-[.5px] text-[#00B3A4] m-0 mb-[9px] max-lg:text-[14px] max-sm:text-[12px]">
-    INNOVATE
+    CREATE
    </h3>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="#services">
-    Our Services
+    What We Build
    </a>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="#projects">
-    Our Projects
+    Our Work
    </a>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="{{ route('hiring.index') }}">
-    Careers / Hiring
+    Join the Team
    </a>
   </div>
   <div class="karis-footer-link-column flex flex-col items-start gap-[18px] max-lg:gap-[14px]">
    <h3 class="text-[clamp(15px,1.35vw,25px)] font-[850] tracking-[.5px] text-[#00B3A4] m-0 mb-[9px] max-lg:text-[14px] max-sm:text-[12px]">
-    SUCCESS
+    CONNECT
    </h3>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="#community">
-    Community
+    KARIS Community
    </a>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="#news">
-    News &amp; Articles
+    In the News
    </a>
    <a class="text-[clamp(13px,1.15vw,21px)] text-[#62416d] no-underline transition-colors duration-200 hover:text-[#d3449a] max-lg:text-[13px] max-sm:text-[12px]" href="{{ route('contact.index') }}">
-    Contact Us
+    Book a Project
    </a>
   </div>
   <div class="karis-footer-copyright col-span-full self-end mt-[42px] text-[#89668d] text-[clamp(11px,1vw,17px)] font-[600] border-t border-[rgba(194,95,165,.22)] pt-[18px] max-lg:mt-[34px] max-lg:text-[11px]">
